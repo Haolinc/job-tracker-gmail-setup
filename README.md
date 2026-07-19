@@ -1,6 +1,6 @@
 # job-tracker-gmail-setup
 
-Setup guide for the Job Tracker application on how to create a Google Cloud project, enable the Gmail API, and generate the OAuth credentials the app needs.
+Setup guide for the <a href="https://github.com/Haolinc/job-tracker">Job Tracker application</a> on how to create a Google Cloud project, enable the Gmail API, and generate the OAuth credentials the app needs.
 
 ## Gmail API setup
 
