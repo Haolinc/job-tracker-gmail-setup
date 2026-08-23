@@ -6,8 +6,6 @@ Google has no API that creates an OAuth client for you, so the four sections bel
 
 **Each section gives you two routes to the same place.** A **shortcut** link that opens the exact console page you need, and a collapsible **click through the console yourself** walkthrough with a screenshot for every step. The shortcut is faster; the walkthrough shows you where things actually live, which helps if Google has moved a page or you would simply rather see it. Take whichever you prefer, and feel free to mix them section by section.
 
-**Before you start:** section 3 asks for an **Authorized redirect URI**. The Job Tracker launcher shows the exact value under **Config -> Google Cloud setup**, already matching the port it is configured to use. Copy it from there rather than typing it out.
-
 **Contents**
 
 1. [Create a project and turn on the Gmail API](#1-create-a-project-and-turn-on-the-gmail-api)
